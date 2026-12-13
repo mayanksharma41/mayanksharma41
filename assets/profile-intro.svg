@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 46">
+  <title>Full-stack developer exploring AI and machine learning</title>
+  <style>
+    text {fill:#075da8}
+    @media (prefers-color-scheme: dark) {text {fill:#67d8f5}}
+    .tagline {animation: type 1.75s steps(53, end) both}
+    @keyframes type {from {clip-path:inset(0 100% 0 0)} to {clip-path:inset(0 0 0 0)}}
+    .underline {stroke-dasharray:88; animation: reveal 1s cubic-bezier(.22,1,.36,1) .8s both}
+    @keyframes reveal {from {stroke-dashoffset:88} to {stroke-dashoffset:0}}
+    @media (prefers-reduced-motion: reduce) {.underline,.tagline {animation:none}}
+  </style>
+  <text class="tagline" x="260" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="650">Full-stack developer exploring AI and machine learning</text>
+  <path class="underline" d="M216 38h88" fill="none" stroke="#29a6cc" stroke-width="2" stroke-linecap="round"/>
+</svg>

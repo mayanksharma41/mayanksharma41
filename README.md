@@ -1,14 +1,23 @@
 <h1 align="center">Hi, I’m Mayank Sharma</h1>
 
-<p align="center"><strong>Full-stack developer exploring AI and machine learning</strong></p>
+<p align="center">
+  <img src="assets/profile-intro.svg" width="520" alt="Full-stack developer exploring AI and machine learning">
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mayanksharma123tech/"><img src="https://img.shields.io/badge/LinkedIn-Mayank%20Sharma-0A66C2" alt="Connect with Mayank Sharma on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mayanksharma123tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect with Mayank Sharma on LinkedIn"></a>
 </p>
 
 ## About Me
 
-I’m studying Computer Engineering and building web apps that take a workflow from the browser to the backend. I’m currently looking for a backend or full-stack engineering internship.
+<table width="100%">
+<tr>
+<td>
+<img align="right" src="assets/about-terminal.svg" width="46%" alt="Terminal with Mayank’s interests in full-stack development and AI/ML, backend systems, and the stack TypeScript, React, Bun, and PostgreSQL">
+<p>I’m studying Computer Engineering and building web apps that take a workflow from the browser to the backend.</p>
+</td>
+</tr>
+</table>
 
 ## Featured Projects
 
@@ -24,7 +33,7 @@ I’m studying Computer Engineering and building web apps that take a workflow f
 <li>Auth0 sign-in gives users access to their own submission history and source code.</li>
 </ul>
 <p><strong>Stack</strong> · React, TypeScript, Bun, Express, PostgreSQL, Redis, BullMQ, Docker</p>
-<p><a href="https://remote-code-executor-seven.vercel.app/"><strong>Live Demo</strong></a> · <a href="https://github.com/mayanksharma41/remote-code-executor">Source</a></p>
+<p><a href="https://remote-code-executor-seven.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0969DA?style=for-the-badge" alt="Live Demo"></a> · <a href="https://github.com/mayanksharma41/remote-code-executor"><img src="https://img.shields.io/badge/Source-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source"></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Site-Sync</h3>
@@ -36,7 +45,7 @@ I’m studying Computer Engineering and building web apps that take a workflow f
 <li>Track material requests, stock, and petty cash receipts.</li>
 </ul>
 <p><strong>Stack</strong> · React, JavaScript, Firebase Authentication, Cloud Firestore, Cloudinary, Firebase Hosting</p>
-<p><a href="https://construction-management-3efb0.web.app/"><strong>Live Demo</strong></a> · <a href="https://github.com/mayanksharma41/Site-Sync">Source</a></p>
+<p><a href="https://construction-management-3efb0.web.app/"><img src="https://img.shields.io/badge/Live%20Demo-0969DA?style=for-the-badge" alt="Live Demo"></a> · <a href="https://github.com/mayanksharma41/Site-Sync"><img src="https://img.shields.io/badge/Source-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source"></a></p>
 </td>
 </tr>
 </table>

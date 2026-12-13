@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 171">
+  <title>Mayank Sharma’s developer profile</title>
+  <style>
+    .line {animation: reveal .56s steps(18,end) var(--delay) both}
+    @keyframes reveal {from {clip-path:inset(0 100% 0 0)} to {clip-path:inset(0)}}
+    @media (prefers-reduced-motion:reduce) {.line {animation:none}}
+  </style>
+  <rect x="1" y="1" width="366" height="169" rx="10" fill="#101c2c" stroke="#38516b"/>
+  <path d="M1 34h366" stroke="#38516b"/>
+  <g fill="#76d5ec">
+    <rect x="16" y="13" width="8" height="8" rx="2"/>
+    <rect x="28" y="13" width="8" height="8" rx="2" opacity=".5"/>
+    <rect x="40" y="13" width="8" height="8" rx="2" opacity=".28"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17">
+    <text x="63" y="22" fill="#c9d9ec" font-size="13">mayanksharma41</text>
+    <text x="18" y="60" fill="#72e3ed">$ <tspan fill="#eef6ff">whoami</tspan></text>
+    <text class="line" style="--delay:.12s" x="18" y="84" fill="#eef6ff">Builds full-stack web apps</text>
+    <text class="line" style="--delay:.45s" x="18" y="106" fill="#eef6ff">Exploring AI/ML</text>
+    <text class="line" style="--delay:.78s" x="18" y="128" fill="#eef6ff">Focused on backend systems</text>
+    <text class="line" style="--delay:1s" x="18" y="151" fill="#a9c5dd" font-size="14">TypeScript / React / Bun / PostgreSQL</text>
+  </g>
+</svg>
